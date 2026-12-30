@@ -1,4 +1,4 @@
-# Ava (آوا) — Native macOS Liquid Glass Speech-to-Text Studio
+# Ava (آوا) — Native macOS Speech-to-Text Studio
 
 A native macOS 26+ (Apple Silicon) voice-to-text application built with **SwiftUI Liquid Glass** and powered on-device by Telegram's [**tinyasr**](https://github.com/dkaraush/tinyasr) (`libtinyasr.a` + `tinylid` + `Silero VAD` + `TinyPar`).
 
