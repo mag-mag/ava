@@ -6,7 +6,7 @@ A native macOS 26+ (Apple Silicon) voice-to-text application built with **SwiftU
 
 - **100% On-Device & Offline** — Zero cloud APIs, powered by Telegram's INT4 quantized TinyASR models (~30–38 MiB each) running at up to **~155× realtime** on Apple Silicon Performance cores via GCD (`dispatch_apply_f`).
 - **First-Class Persian (فارسی v2) + English + 75 Languages** — Includes `fa.tzf` (ZWNJ-preserving, colloquial Neyshekar, native English code-switching), `en-ru-uk.tzf`, automatic spoken language detection (`tinylid`), Silero VAD, and automatic paragraphing (`tinypar`).
-- **Liquid Glass Design System** — See [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md). Synthesizes Apple's native macOS Liquid Glass (`.glassEffect`, `GlassEffectContainer`) with a calm, audio-reactive convex **Liquid Glass Voice Orb** and layered frosted controls.
+- **Liquid Glass Design** — Synthesizes Apple's native macOS Liquid Glass (`.glassEffect`, `GlassEffectContainer`) with a calm, audio-reactive convex **Liquid Glass Voice Orb** and layered frosted controls.
 - **Three Seamless Workflows**:
   1. **Floating Liquid Glass HUD (`⌥ Space`)** — Non-activating floating capsule accessible from any macOS app with live streaming captions and automatic insertion into the active text field.
   2. **Studio Window** — Live dictation, drag-and-drop audio/video file transcription (`.m4a`, `.mp3`, `.wav`, `.mp4`, `.mov`), searchable history, word timestamps, and `.txt` / `.md` / `.srt` export.

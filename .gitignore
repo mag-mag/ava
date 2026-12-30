@@ -8,6 +8,9 @@ DerivedData/
 # Vendored tinyasr clone and compiled static library (built via ./scripts/build-tinyasr.sh)
 Vendor/
 
+# Local docs
+DESIGN_SYSTEM.md
+
 # macOS
 .DS_Store
 *.swp
