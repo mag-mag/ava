@@ -2,6 +2,16 @@
 
 A native macOS 26+ (Apple Silicon) voice-to-text application built with **SwiftUI Liquid Glass** and powered on-device by Telegram's [**tinyasr**](https://github.com/dkaraush/tinyasr) (`libtinyasr.a` + `tinylid` + `Silero VAD` + `TinyPar`).
 
+![Ava — Native macOS Liquid Glass Speech-to-Text Studio](assets/preview.png)
+
+<p align="center">
+  <a href="https://github.com/mag-mag/ava/releases/download/v1.0.0/Ava-1.0.0.dmg">
+    <strong>⬇️ Download Ava v1.0.0 (.dmg)</strong>
+  </a>
+  <br />
+  <sub>macOS 26+ (Apple Silicon) · Includes Persian &amp; English models by default (77 MB)</sub>
+</p>
+
 ## Highlights
 
 - **100% On-Device & Offline** — Zero cloud APIs, powered by Telegram's INT4 quantized TinyASR models (~30–38 MiB each) running at up to **~155× realtime** on Apple Silicon Performance cores via GCD (`dispatch_apply_f`).
