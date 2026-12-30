@@ -1,0 +1,5 @@
+module CTinyASR {
+    header "include/tinyasr.h"
+    header "include/tinylid.h"
+    export *
+}

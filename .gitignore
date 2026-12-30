@@ -1,0 +1,14 @@
+# Swift Package Manager & build outputs
+.build/
+build/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+
+# Vendored tinyasr clone and compiled static library (built via ./scripts/build-tinyasr.sh)
+Vendor/
+
+# macOS
+.DS_Store
+*.swp
+*~
